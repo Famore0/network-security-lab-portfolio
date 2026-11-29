@@ -1,0 +1,12 @@
+Week 2 - execution results
+
+Receiver terminal output
+Waiting for connection on 127.0.0.1:65432...
+Connected by ('127.0.0.1', 54109)
+Decrypted message: Hello from the secure sender! This is confidential.
+
+Sender terminal output
+AES key: 32 bytes; IV: 16 bytes
+RSA-encrypted AES key: 256 bytes
+Plaintext: 51 bytes; ciphertext: 51 bytes
+Encrypted message sent!
