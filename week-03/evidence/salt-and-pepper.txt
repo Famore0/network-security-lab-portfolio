@@ -1,0 +1,25 @@
+Environment: Windows PowerShell, Python 3.13
+Command: .\.venv\Scripts\python.exe salt_and_pepper.py
+
+1. No salt
+First hash: 6384e02d9a47ac61c64950915c878ea54cc91a3d9c11d7497818017db8356d2a
+Second hash: 6384e02d9a47ac61c64950915c878ea54cc91a3d9c11d7497818017db8356d2a
+Same password produces matching hashes: True
+
+2. Different random salts
+First salt: 6856a30b7f41957ee36d75d2ad616295
+First salted hash: 9597edcc98a5efbd8665ee7e66cbf56346231042ba3f32971b7c6cbd0a0a9087
+Second salt: d5dbb03508a999577ba104e911750754
+Second salted hash: e44d97ebc3937d520f1045b330d7459680806ac9f01d95fb2822732fa7806a2d
+Hashes match with different salts: False
+
+3. Add a secret pepper
+Peppered hash: 8055254f3a66dacb4b827e88eb00e442d0f906e96d79c51b7cead70023cdecb1
+Fields in the stored record: salt, hash
+Correct password and pepper verify: True
+Wrong password verifies: False
+Different pepper verifies: False
+
+The salt is stored with the hash. The pepper is a separate secret.
+This demo generates a temporary pepper in memory for each run.
+SHA-256 demonstrates the principle. Use a slow password-hashing function for storage.
