@@ -1,0 +1,22 @@
+PS C:\Users\omarc\Downloads\week-4> python3.13 worm_simulation.py
+Section 4 - Worm propagation simulation
+Simulated hosts: 60 | Rounds: 8 | Random seed: 42
+Every simulated host is susceptible; targets are chosen randomly.
+
+Cumulative infected hosts
+Round   2 attempts   4 attempts   Limited to 1
+    0            1            1              1
+    1            3            5              2
+    2            9           20              4
+    3           21           49              8
+    4           40           60             14
+    5           55           60             24
+    6           59           60             34
+    7           60           60             49
+    8           60           60             53
+
+Simulated events saved to: C:\Users\omarc\Downloads\week-4\worm_events.csv
+The CSV records the 4-attempt scenario for Section 5.
+Rate limiting slows spread in this model; it does not remove infected hosts.
+This is a simplified model with no recovery, patching or network segmentation.
+No real network traffic was generated.

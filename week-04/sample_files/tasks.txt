@@ -1,0 +1,3 @@
+Create a baseline of the sample files.
+Compare later file hashes against the saved baseline.
+Investigate any changes before updating the baseline.

@@ -1,0 +1,19 @@
+PS C:\Users\omarc\Downloads\week-4> python3.13 monitoring_prototype.py
+Section 5 - Layered monitoring prototype
+File change alerts: 1
+Signature file alerts: 1
+Simulated outbound-rate alerts (more than 3/round): 315
+With a threshold of more than 4/round: 0
+Total alerts logged: 317
+Alert log saved to: C:\Users\omarc\Downloads\week-4\monitor_alerts.csv
+
+Example alerts:
+FILE_MODIFIED: notes.txt | Difference from the saved baseline; investigate authorisation
+SIGNATURE_MATCH: harmless_matches.txt | 5 pattern matches; may be harmless documentation
+SIMULATED_OUTBOUND_RATE: host-000 | round 1 | 4 attempts; threshold is more than 3 per round
+SIMULATED_OUTBOUND_RATE: host-000 | round 2 | 4 attempts; threshold is more than 3 per round
+SIMULATED_OUTBOUND_RATE: host-001 | round 2 | 4 attempts; threshold is more than 3 per round
+
+The rate check counts simulated attempts per host per round, not real connections.
+Raising the threshold misses this fixed-rate scenario; alerts need context and tuning.
+No automatic containment or baseline changes were performed.

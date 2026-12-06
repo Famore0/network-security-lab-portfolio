@@ -1,0 +1,3 @@
+This inert example splits a function name into two strings.
+function_name = "ev" + "al"
+The scanner does not join strings or analyse program behaviour.

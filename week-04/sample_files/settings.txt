@@ -1,0 +1,3 @@
+application=integrity-lab
+logging=enabled
+mode=demo

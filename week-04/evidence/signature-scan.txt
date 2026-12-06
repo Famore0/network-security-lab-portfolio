@@ -1,0 +1,14 @@
+PS C:\Users\omarc\Downloads\week-4> python3.13 signature_scan.py
+Section 3 - Signature-based detection
+NO MATCH: clean.txt
+FLAGGED: harmless_matches.txt
+  Line 2: eval\(
+  Line 3: base64\.b64decode
+  Line 4: socket\.connect
+  Line 5: exec\(
+  Line 6: import os
+NO MATCH: split_pattern.txt
+Summary: 3 files scanned, 1 flagged, 5 pattern matches
+A match needs investigation; harmless documentation can trigger these patterns.
+No match does not prove safety. Split or rewritten expressions can evade literal patterns.
+All sample contents were read as text and were not executed.

@@ -1,0 +1,18 @@
+Week 5 - Manual verification of the Wapiti reflected XSS finding
+
+Target: the user's Google Gruyere training instance
+Instance URL: https://google-gruyere.appspot.com/483476557849719270771214029837620560539/
+Affected page: snippets.gtl
+Parameter: uid
+Payload: <ScRiPt>alert('wizc2oa8zn')</sCrIpT>
+
+Request opened in the user's browser:
+https://google-gruyere.appspot.com/483476557849719270771214029837620560539/snippets.gtl?uid=%3CScRiPt%3Ealert%28%27wizc2oa8zn%27%29%3C%2FsCrIpT%3E
+
+Observed result: Chrome displayed a JavaScript alert containing wizc2oa8zn.
+Evidence: xss-confirmation.webp shows the target URL and the alert.
+Conclusion: the browser executed the injected JavaScript, confirming the reported XSS for this request.
+
+This was a harmless popup check on the training instance. No credential theft,
+data extraction or account takeover was tested. A remediation was not implemented
+or tested in this exercise.

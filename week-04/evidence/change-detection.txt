@@ -1,0 +1,19 @@
+Before editing notes.txt:
+
+Section 2 - Detecting suspicious file changes
+UNCHANGED: notes.txt
+UNCHANGED: settings.txt
+UNCHANGED: tasks.txt
+Summary: 3 unchanged, 0 modified, 0 deleted, 0 added
+No changes detected against the saved baseline.
+The baseline has not been changed.
+
+After editing notes.txt:
+
+Section 2 - Detecting suspicious file changes
+UNCHANGED: settings.txt
+UNCHANGED: tasks.txt
+MODIFIED: notes.txt
+Summary: 2 unchanged, 1 modified, 0 deleted, 0 added
+Changes detected. Investigate before deciding whether they are authorised.
+The baseline has not been changed.

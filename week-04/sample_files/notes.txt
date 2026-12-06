@@ -1,0 +1,3 @@
+Network and System Security - Week 4
+This is an ordinary sample file for the file integrity exercise.
+This file has been changed 

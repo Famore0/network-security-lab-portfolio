@@ -1,0 +1,6 @@
+Documentation examples only. None of these lines is executed.
+The expression eval('2 + 2') evaluates a simple calculation.
+The name base64.b64decode describes a decoding function.
+The text socket.connect is a connection-related pattern.
+The expression exec('print(1)') is an example in this document.
+The statement import os is a common legitimate import.

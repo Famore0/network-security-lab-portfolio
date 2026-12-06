@@ -1,0 +1,9 @@
+PS C:\Users\omarc\Downloads\week-4> python3.13 file_integrity.py
+Section 1 - File integrity baseline
+notes.txt: 91667706f22ee3f40df5669b2c1d97590068bb004a46ca6cde6850d18465a145
+settings.txt: 305cdec2ca6bc559240a988e6d0de54a0eb1cd607592448549ddf9ed324dab50
+tasks.txt: 21b341adac35defb1350e2007222fecdfd17c103d90a31bf0c0e686c109eebd6
+Files recorded: 3
+Baseline saved to: C:\Users\omarc\Downloads\week-4\baseline.csv
+Each CSV row contains the filename, SHA-256 hash and UTC baseline timestamp.
+Keep the baseline and sample files for Section 2.
