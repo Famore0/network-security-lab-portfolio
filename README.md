@@ -7,6 +7,7 @@ This portfolio is organised by teaching week. Each completed entry includes the 
 ## Weekly work
 
 | Week | Topic |
+| --- | --- |
 | 1 | Foundations of computer security and career readiness |
 | 2 | RSA and AES encryption over Python sockets |
 | 3 | Authentication and access control |
